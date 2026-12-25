@@ -1,0 +1,2 @@
+# O .bat precisa de quebras de linha do Windows
+*.bat text eol=crlf

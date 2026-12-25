@@ -1,0 +1,4 @@
+# Audio fica fora do git
+*.mp3
+musicas/
+ffmpeg.exe
